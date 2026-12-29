@@ -1,3 +1,5 @@
+Lea is made from Rain by Blender Studio, https://studio.blender.org/characters/rain/, licence CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Her face, body, hair and clothes were changed.
+
 three.js, MIT License, Copyright 2010-2026 Three.js Authors, https://threejs.org
 node-qrcode, MIT License, Copyright 2012 Ryan Day, https://github.com/soldair/node-qrcode
 D-DIN, SIL Open Font License 1.1, Copyright 2017 Datto Inc.
